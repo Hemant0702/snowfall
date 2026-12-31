@@ -22,19 +22,20 @@ export default function InvitationScreen({ setMode, updateResponse }) {
         <p className="text-xl leading-relaxed mb-8 text-white/90">
           There’s something I’ve been meaning to say —
           <br /><br />
-          If you ever feel like stepping out,
-          not for anything grand,
-          just for a quiet evening…
+          You are the best thing which happened to me this year.
+          You are the plot twist of my life which I was waiting for so long, the lonely nights I've spent, the quiet evenings I've seen, the boring
+          days I've lived, but I always kept wondering what will I feel when I meet someone who'll love me, and here we are, I'm grateful to be here where everyday I
+          get a chance to talk to you, to convey my feelings, the romance we do, the tease which make sure to tie our bond even more stronger, I'm grateful
+          for all of these. 
+          Nikita (my Doraemon🐧) - I love you so much.
         </p>
 
         <p className="text-lg leading-relaxed mb-8 text-white/80">
-          Maybe a walk around old streets of pink city,
-          or sitting somewhere calm,
-          letting music or the city do the talking.
+          I'm eagerly waiting for the day when we'll be together exploring a new city.
         </p>
 
         <p className="text-base leading-relaxed mb-10 text-white/70 italic">
-          Just a simple moment, if you’d like.
+          Till then, I miss you so much and I love you ❣️🩷🥹
         </p>
 
         <div className="flex justify-center gap-6">
@@ -47,7 +48,7 @@ export default function InvitationScreen({ setMode, updateResponse }) {
   bg-amber-400/90 hover:bg-amber-300
   text-black font-medium transition"
 >
-  I’d like that
+  I love you too 🩷
 </button>
 
 <button
@@ -59,7 +60,7 @@ export default function InvitationScreen({ setMode, updateResponse }) {
   bg-white/20 hover:bg-white/30
   text-white font-medium transition"
 >
-  Maybe another time
+  okay, got it 😏, what else!
 </button>
 
         </div>

@@ -2,7 +2,7 @@ import emailjs from "@emailjs/browser";
 
 export const sendEmail = async (responses) => {
   return emailjs.send(
-    "service_6gg1719",
+    "service_jpl63zd",
     "template_pbi35ej",
     {
       data: JSON.stringify(responses, null, 2)

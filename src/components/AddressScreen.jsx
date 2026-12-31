@@ -49,7 +49,7 @@ export default function AddressScreen({ onSubmit, onSkip }) {
 
         <div className="space-y-4">
           <input
-            placeholder="Your name"
+            placeholder="Your name (Kucchu Pucchu)"
             className="w-full px-4 py-3 rounded-xl
             bg-white/80 placeholder-slate-500
             focus:outline-none"
@@ -60,7 +60,7 @@ export default function AddressScreen({ onSubmit, onSkip }) {
           />
 
           <input
-            placeholder="Mobile number (optional)"
+            placeholder="Mobile number (optional  -I already have it 😉😘)"
             className="w-full px-4 py-3 rounded-xl
             bg-white/80 placeholder-slate-500
             focus:outline-none"

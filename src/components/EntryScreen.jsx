@@ -21,7 +21,7 @@ export default function EntryScreen({ setMode }) {
           <br />
           I made something small.
           <br />
-          You don’t need to react to it.
+          I hope you will like it 🩷🤗.
         </p>
 
         <p className="text-lg leading-relaxed text-white/80 mb-8">

@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useRef, useEffect } from "react";
 import Snowfall from "./components/Snowfall";
 import EntryScreen from "./components/EntryScreen";
 import DiscoverScreen from "./components/DiscoverScreen";
@@ -58,8 +58,53 @@ export default function App() {
     setMode("end");
   };
   
-  
+  const audioRef = useRef(null);
+  const [isPlaying, setIsPlaying] = useState(false);
 
+  // Set background music volume
+  useEffect(() => {
+    if (audioRef.current) {
+      audioRef.current.volume = 0.25;
+    }
+  }, []);
+const MUSIC_SRC = `${import.meta.env.BASE_URL}music/christmas_tune.mp3`;
+  // Play / Pause music
+  // const toggleMusic = async () => {
+  //   const audio = audioRef.current;
+
+  //   if (!audio) return;
+
+  //   if (audio.paused) {
+  //     try {
+  //       await audio.play();
+  //       setIsPlaying(true);
+  //     } catch (error) {
+  //       console.error("Music playback failed:", error);
+  //       setIsPlaying(false);
+  //     }
+  //   } else {
+  //     audio.pause();
+  //     setIsPlaying(false);
+  //   }
+  // };
+  const toggleMusic = async () => {
+    const audio = audioRef.current;
+  
+    if (!audio) {
+      console.error("Audio reference not found");
+      return;
+    }
+  
+    try {
+      if (audio.paused) {
+        await audio.play();
+      } else {
+        audio.pause();
+      }
+    } catch (error) {
+      console.error("Playback error:", error);
+    }
+  };
   return (
     <div
       className={`min-h-screen relative overflow-hidden text-white
@@ -69,6 +114,27 @@ export default function App() {
           : ""
       }`}
     >
+        {/* Background Music */}
+        <audio
+  ref={audioRef}
+  src={MUSIC_SRC}
+  loop
+  preload="auto"
+  onPlay={() => setIsPlaying(true)}
+  onPause={() => setIsPlaying(false)}
+  onCanPlay={() => console.log("Audio ready")}
+  onError={(e) => {
+    const a = e.currentTarget;
+    console.log("Audio failed:", a.currentSrc, a.error?.code, a.error?.message);
+  }}
+/>
+      {/* Music Toggle Button */}
+      <button
+      onClick={toggleMusic}
+      className="fixed top-5 right-5 z-[100] bg-white/10 backdrop-blur-md border border-white/20 rounded-full px-4 py-3 hover:bg-white/20 transition-all shadow-lg"
+      >
+      {isPlaying ? "🔊 Stop Music" : "🎵 Play Music"}
+      </button>
       {/* Snowfall only for calm phases */}
       {["entry", "cards"].includes(mode) && <Snowfall />}
 
