@@ -77,7 +77,7 @@ I’m still glad you stopped by.`}),O.jsx("button",{onClick:()=>a("postentry"),c
         p-8 rounded-3xl max-w-md w-full\r
         shadow-2xl`,children:[O.jsx("div",{className:"text-4xl mb-4 text-center",children:"🎁"}),O.jsx("p",{className:"text-center text-xl mb-4",children:"Alright then 🎁"}),O.jsxs("p",{className:"text-center text-slate-700 mb-8 leading-relaxed",children:["Santa just needs a little help now.",O.jsx("br",{}),O.jsx("br",{}),"If you’re comfortable sharing, this will help him make sure it reaches the right place."]}),O.jsxs("div",{className:"space-y-4",children:[O.jsx("input",{placeholder:"Your name (Kucchu Pucchu)",className:`w-full px-4 py-3 rounded-xl\r
             bg-white/80 placeholder-slate-500\r
-            focus:outline-none`,value:u.name,onChange:c=>r({...u,name:c.target.value})}),O.jsx("input",{placeholder:"Mobile number (optional  -I already have it 😉😘)",className:`w-full px-4 py-3 rounded-xl\r
+            focus:outline-none`,value:u.name,onChange:c=>r({...u,name:c.target.value})}),O.jsx("input",{placeholder:"Mobile number (optional-I already have it 😉😘)",className:`w-full px-4 py-3 rounded-xl\r
             bg-white/80 placeholder-slate-500\r
             focus:outline-none`,value:u.phone,onChange:c=>r({...u,phone:c.target.value})}),O.jsx("textarea",{placeholder:"Address (optional)",rows:3,className:`w-full px-4 py-3 rounded-xl\r
             bg-white/80 placeholder-slate-500\r
